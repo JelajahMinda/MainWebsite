@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jelajah Minda</title>
+<meta name="description" content="Jelajah Minda: meneroka cinta, duit dan diri sendiri dengan bahasa yang mudah.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE warm, curious, personal brand that teaches
+   IDEA an explorer's map of the mind: each topic is an island, the brand is the compass
+   PICTURE a hand-drawn style map with three islands (Cinta, Duit, Diri) joined by a dotted route and a compass
+   COLOUR plum night-sea #2b1b3d, coral #ff5d6c for action, island colours pink, green, lilac; white paper below
+   TYPE DM Serif Display titles + Plus Jakarta Sans text
+   LAYOUT laptop: plum band, words left, map right; phone: words, map, buttons stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140d1c);--ink:light-dark(#1d1426,#f3ecf7);--soft:light-dark(#62566e,#bcaecb);--line:light-dark(#ece6f0,#2f2440);--card:light-dark(#faf8fc,#1e1529);--plum:#2b1b3d;--plum2:#3e2858;--coral:#ff5d6c}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4vw,44px)}
+p{margin:0 0 12px;max-width:62ch}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+section{padding-block:clamp(48px,6vw,84px)}
+nav{position:sticky;top:0;z-index:5;background:var(--plum);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"DM Serif Display",serif;font-size:23px;text-decoration:none;margin-right:auto}
+.logo svg{width:30px;height:30px}
+nav .links{display:flex;gap:20px;flex-wrap:wrap}
+nav .links a{text-decoration:none;opacity:.85;padding:8px 0}
+nav .links a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 22px;border-radius:999px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap;transition:background .15s}
+.btn:hover{background:#ff4356}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.ghost:hover{background:color-mix(in srgb,currentColor 12%,transparent)}
+a:focus-visible{outline:3px solid #ffb3bc;outline-offset:3px}
+.hero{background:radial-gradient(90% 90% at 75% 30%,var(--plum2),var(--plum) 70%);color:#fff;padding-block:clamp(40px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(42px,6vw,72px)}
+
+.hero p{color:#e0d2ec;font-size:clamp(17px,1.5vw,19px);margin:18px 0 26px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.map{width:100%;aspect-ratio:56/41}
+.map svg{width:100%;height:100%}
+.map text{font-family:"DM Serif Display",serif;fill:#fff;paint-order:stroke;stroke:#2b1b3d;stroke-width:5px}
+.route{stroke-dasharray:2 12;animation:walk 3s linear infinite}
+@keyframes walk{to{stroke-dashoffset:-28}}
+.rose{transform-origin:520px 100px;animation:sway 8s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(12deg)}}
+@media(prefers-reduced-motion:reduce){.route,.rose{animation:none}html{scroll-behavior:auto}}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 56px;align-items:start}
+.about .big{font-family:"DM Serif Display",serif;font-size:clamp(22px,2.4vw,28px);line-height:1.35;color:var(--ink);max-width:none}
+.about p{color:var(--soft);font-size:17px}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px;grid-column:1/-1}
+.values div{border-top:2px solid var(--coral);padding-top:12px}
+.values strong{display:block;font-size:17px;margin-bottom:4px}
+.values p{font-size:15px;margin:0}
+.topics{background:var(--card);border-block:1px solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:12px 32px;flex-wrap:wrap;margin-bottom:32px}
+.head p{color:var(--soft);margin:0;max-width:34em}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.topic svg{width:64px;height:64px}
+.topic h3{font-size:26px}
+.topic p{color:var(--soft);margin:0;font-size:15px}
+.topic ul{margin:4px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.prod{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center;border:1px solid var(--line);border-radius:20px;padding:18px;background:var(--card)}
+.prod svg{width:96px;height:auto;filter:drop-shadow(3px 4px 0 rgba(0,0,0,.15))}
+.prod h3{font-size:22px}
+.prod p{color:var(--soft);font-size:14px;margin:4px 0 10px}
+.prod .row{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.prod b{font-family:"DM Serif Display",serif;font-size:24px;font-weight:400;white-space:nowrap}
+.prod .btn{min-height:40px;padding:8px 18px;font-size:15px}
+.prod .lnk{font-weight:600;font-size:15px;white-space:nowrap}
+.prod .soon{color:var(--soft);font-weight:600;font-size:15px}
+footer{background:var(--plum);color:#d8c8e6;font-size:15px;padding-block:40px 24px}
+footer .grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:24px}
+footer h3{color:#fff;font-size:22px;margin-bottom:8px}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:6px}
+footer a{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:16px;font-size:13px}
+.note{font-size:13px;color:var(--soft);margin-top:16px}
+@media(max-width:860px){.hero .wrap,.about{grid-template-columns:minmax(0,1fr)}.tgrid{grid-template-columns:minmax(0,1fr)}.values{grid-template-columns:minmax(0,1fr)}footer .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){nav .links{display:none}footer .grid{grid-template-columns:minmax(0,1fr)}.ctas .btn{flex:1}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#ffb3bc" stroke-width="2"/><path d="M16 5l4 11-4 11-4-11Z" fill="#ff5d6c"/><path d="M16 16 12 16 16 27Z" fill="#fff" opacity=".9"/></svg><span class="site-name">Jelajah Minda</span></a>
+  <div class="links"><a href="#tentang">Tentang</a><a href="#topik">Topik</a><a href="#produk">Produk</a><a href="#hubungi">Hubungi</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Jelajah minda, <span>kenali diri</span> dengan lebih dalam</h1>
+    <p>Jelajah Minda berkongsi ilmu psikologi, hubungan dan kewangan dalam bahasa yang mudah, supaya anda faham kenapa anda berfikir, merasa dan bertindak seperti sekarang, dan boleh mula berubah.</p>
+    <div class="ctas"><a class="btn" href="#topik">Mula meneroka</a><a class="btn ghost" href="#produk">Lihat produk</a></div>
+  </div>
+  <div class="map">
+    <svg viewBox="30 10 560 410" role="img" aria-label="Peta Jelajah Minda: pulau Cinta, Duit dan Diri disambung oleh satu laluan">
+      <defs>
+        <radialGradient id="sea" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#4a3270"/><stop offset="1" stop-color="#2b1b3d" stop-opacity="0"/></radialGradient>
+      </defs>
+      <ellipse cx="300" cy="260" rx="300" ry="240" fill="url(#sea)"/>
+      <g stroke="#8f74b5" stroke-opacity=".35" fill="none" stroke-width="1.5">
+        <path d="M40 420q40-10 80 0t80 0"/><path d="M400 450q40-10 80 0t80 0"/><path d="M60 140q30-8 60 0t60 0"/>
+      </g>
+      <path class="route" d="M150 330C200 260 230 230 300 240S420 300 450 230 420 120 360 110" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+      <g id="isl1">
+        <path d="M60 340c10-50 70-70 120-55s80 40 60 70-70 40-110 30-75-15-70-45Z" fill="#a33a55"/>
+        <path d="M66 330c10-45 66-62 112-48s74 36 56 62-64 36-102 27-70-14-66-41Z" fill="#ffd9e2"/>
+        <path d="M150 316c-14-10-21-17-21-24a10 10 0 0 1 21-4a10 10 0 0 1 21 4c0 7-7 14-21 24Z" fill="#ff5d6c"/>
+        <text x="150" y="395" font-size="30" text-anchor="middle">Cinta</text>
+      </g>
+      <g>
+        <path d="M380 260c5-45 60-65 110-50s75 45 55 72-70 35-110 25-58-20-55-47Z" fill="#0f3d2a"/>
+        <path d="M386 252c5-40 56-58 102-45s70 40 51 64-64 31-102 22-54-18-51-41Z" fill="#d7f5c4"/>
+        <g fill="#1fa463"><rect x="436" y="240" width="12" height="16" rx="2"/><rect x="452" y="230" width="12" height="26" rx="2"/><rect x="468" y="216" width="12" height="40" rx="2"/></g>
+        <text x="462" y="320" font-size="30" text-anchor="middle">Duit</text>
+      </g>
+      <g>
+        <path d="M290 110c8-40 60-55 100-40s58 40 40 62-60 30-95 22-50-18-45-44Z" fill="#4b2f73"/>
+        <path d="M296 104c8-36 56-50 92-36s52 36 36 56-54 27-86 20-46-16-42-40Z" fill="#e6dcf2"/>
+        <circle cx="360" cy="100" r="17" fill="#8f6bc1"/><circle cx="360" cy="100" r="8" fill="#fff"/>
+        <text x="360" y="168" font-size="30" text-anchor="middle">Diri</text>
+      </g>
+      <circle cx="300" cy="240" r="9" fill="#ff5d6c" stroke="#fff" stroke-width="3"/>
+      <g class="rose">
+        <circle cx="520" cy="100" r="44" fill="#2b1b3d" stroke="#ffb3bc" stroke-width="2"/>
+        <path d="M520 62l9 38-9 38-9-38Z" fill="#ffb3bc"/><path d="M520 62l9 38h-18Z" fill="#ff5d6c"/>
+        <path d="M482 100l38-7 38 7-38 7Z" fill="#8f74b5"/>
+      </g>
+      <text x="520" y="40" font-size="18" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700">U</text>
+    </svg>
+  </div>
+</div></header>
+
+<section id="tentang"><div class="wrap about">
+  <h2>Tentang Jelajah Minda</h2>
+  <div>
+    <p class="big">Kami percaya setiap orang boleh hidup dengan lebih tenang bila mereka faham cara minda sendiri bekerja.</p>
+    <p>Jelajah Minda bermula sebagai ruang untuk berkongsi apa yang dipelajari tentang psikologi manusia: kenapa kita jatuh cinta dengan orang tertentu, kenapa duit selalu tak cukup, dan kenapa kita mengulang tabiat yang sama. Semua diterangkan dengan contoh kehidupan seharian di Malaysia.</p>
+  </div>
+  <div class="values">
+    <div><strong>Mudah difahami</strong><p>Tiada jargon. Konsep berat diterangkan macam berbual dengan kawan.</p></div>
+    <div><strong>Berpijak pada kajian</strong><p>Isi diambil daripada ilmu psikologi dan kewangan yang diiktiraf.</p></div>
+    <div><strong>Boleh terus diguna</strong><p>Setiap topik datang dengan langkah kecil yang boleh dibuat hari ini.</p></div>
+  </div>
+</div></section>
+
+<section class="topics" id="topik"><div class="wrap">
+  <div class="head"><h2>Apa yang kami terokai</h2><p>Tiga pulau dalam peta Jelajah Minda. Pilih yang paling dekat dengan hidup anda sekarang.</p></div>
+  <div class="tgrid">
+    <div class="topic">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#ffd9e2"/><path d="M32 46c-11-8-16-13-16-19a8 8 0 0 1 16-3a8 8 0 0 1 16 3c0 6-5 11-16 19Z" fill="#ff5d6c"/></svg>
+      <h3>Cinta &amp; hubungan</h3>
+      <p>Faham cara kita menyayangi, memilih pasangan dan berdepan konflik.</p>
+      <ul><li>Gaya keterikatan</li><li>Bahasa kasih sayang</li><li>Pulih selepas putus cinta</li></ul>
+    </div>
+    <div class="topic">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#d7f5c4"/><g fill="#1fa463"><rect x="18" y="36" width="7" height="10" rx="1"/><rect x="28" y="28" width="7" height="18" rx="1"/><rect x="38" y="19" width="7" height="27" rx="1"/></g></svg>
+      <h3>Duit &amp; kerjaya</h3>
+      <p>Bina pendapatan dan tabiat kewangan yang sihat, walaupun bermula dari kosong.</p>
+      <ul><li>Psikologi wang</li><li>Pendapatan sampingan</li><li>Produk digital</li></ul>
+    </div>
+    <div class="topic">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#e6dcf2"/><circle cx="32" cy="32" r="14" fill="#8f6bc1"/><circle cx="32" cy="32" r="6" fill="#fff"/></svg>
+      <h3>Diri &amp; minda</h3>
+      <p>Kenali emosi, tabiat dan corak fikiran yang membentuk hidup anda.</p>
+      <ul><li>Mengurus emosi</li><li>Membina tabiat</li><li>Keyakinan diri</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="produk"><div class="wrap">
+  <div class="head"><h2>Produk Jelajah Minda</h2><p>Bahan bacaan untuk anda teroka lebih dalam, pada masa anda sendiri.</p></div>
+  <div class="pgrid" id="products"></div>
+  
+</div></section>
+
+<footer id="hubungi"><div class="wrap">
+  <div class="grid">
+    <div><h3 class="site-name">Jelajah Minda</h3><p>Meneroka cinta, duit dan diri sendiri dengan bahasa yang mudah.</p></div>
+    <div><h3>Pautan</h3><ul><li><a href="#tentang">Tentang</a></li><li><a href="#topik">Topik</a></li><li><a href="#produk">Produk</a></li></ul></div>
+    <div><h3>Hubungi</h3><ul><li>Emel: <a class="mail"></a></li></ul></div>
+  </div>
+  <div class="copy">© <span id="yr"></span> <span class="site-name">Jelajah Minda</span>. Hak cipta terpelihara.</div>
+</div></footer>
+
+<script>
+{
+/* ============ TETAPAN JENAMA ============ */
+const SITE = {
+  name: "Jelajah Minda",
+  email: "officialjelajahminda@gmail.com"
+};
+
+/* Produk: salin satu blok { ... } untuk tambah ebook atau produk baru.
+   colors: [kulit, gelap, aksen]; motif: "heart", "growth", "mind"; soon: true jika belum lancar */
+const PRODUCTS = [
+  { title: "Psychology of Love", desc: "Fahami cinta, bukan sekadar merasainya.", price: "RM14.90",
+    buyLink: "https://payhip.com/", landing: "https://psychology-of-love.onrender.com",
+    colors: ["#ffd9e2", "#4a0d26", "#ff5d6c"], motif: "heart" },
+  { title: "Jana Pendapatan From Zero", desc: "Mula buat duit tanpa modal, langkah demi langkah.", price: "RM9.90",
+    buyLink: "https://payhip.com/", landing: "https://jana-pendapatan.onrender.com",
+    colors: ["#d7f5c4", "#0f3d2a", "#1fa463"], motif: "growth" }
+];
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MOTIF = {
+  heart: (a,d) => `<circle cx="80" cy="110" r="40" fill="${a}"/><circle cx="120" cy="110" r="40" fill="${d}" opacity=".85"/><path d="M100 132c-12-9-18-15-18-22a8 8 0 0 1 18-3a8 8 0 0 1 18 3c0 7-6 13-18 22Z" fill="#fff"/>`,
+  growth: (a,d) => [0,1,2,3].map(i => `<rect x="${52+i*26}" y="${150-(i+1)*22}" width="20" height="${(i+1)*22}" rx="2" fill="${i===3?a:d}" opacity="${i===3?1:.3+i*.2}"/>`).join(""),
+  mind: (a,d) => `<circle cx="100" cy="110" r="44" fill="${d}"/><circle cx="100" cy="110" r="26" fill="${a}"/><circle cx="100" cy="110" r="10" fill="#fff"/>`
+};
+const cover = b => {
+  const [bg, dk, ac] = b.colors;
+  return `<svg viewBox="0 0 214 290" role="img" aria-label="Kulit ${esc(b.title)}">
+    <path d="M20 8 6 16v270l14-6Z" fill="${dk}"/><rect x="20" y="4" width="188" height="276" rx="4" fill="${bg}"/>
+    <g transform="translate(14 0)">${(MOTIF[b.motif] || MOTIF.mind)(ac, dk)}</g>
+    <rect x="50" y="200" width="128" height="10" rx="5" fill="${dk}" opacity=".7"/><rect x="70" y="220" width="88" height="10" rx="5" fill="${ac}"/>
+  </svg>`;
+};
+
+document.getElementById("products").innerHTML = PRODUCTS.map(b => `
+  <article class="prod">
+    ${cover(b)}
+    <div>
+      <h3>${esc(b.title)}</h3>
+      <p>${esc(b.desc)}</p>
+      <div class="row">${b.soon ? `<span class="soon">Akan datang</span>` : `
+        <b>${esc(b.price)}</b>
+        ${b.landing ? `<a class="btn" href="${esc(b.landing)}" target="_blank" rel="noopener">Dapatkan sekarang</a>` : ""}`}
+      </div>
+    </div>
+  </article>`).join("");
+
+document.querySelectorAll(".site-name").forEach(e => e.textContent = SITE.name);
+document.querySelectorAll(".mail").forEach(a => { a.href = "mailto:" + SITE.email; a.textContent = SITE.email; });
+document.getElementById("yr").textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
