@@ -70,13 +70,13 @@ a:focus-visible{outline:3px solid #ffb3bc;outline-offset:3px}
 .topic h3{font-size:26px}
 .topic p{color:var(--soft);margin:0;font-size:15px}
 .topic ul{margin:4px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
-.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
-.prod{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center;border:1px solid var(--line);border-radius:20px;padding:18px;background:var(--card)}
-.prod svg{width:96px;height:auto;filter:drop-shadow(3px 4px 0 rgba(0,0,0,.15))}
-.prod h3{font-size:22px}
-.prod p{color:var(--soft);font-size:14px;margin:4px 0 10px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
+.prod{display:grid;grid-template-columns:clamp(110px,28%,170px) minmax(0,1fr);gap:22px;align-items:center;border:1px solid var(--line);border-radius:22px;padding:22px;background:var(--card)}
+.prod svg,.prod img{width:100%;height:auto;display:block;border-radius:4px;box-shadow:4px 6px 0 rgba(0,0,0,.15)}
+.prod h3{font-size:26px}
+.prod p{color:var(--soft);font-size:15px;margin:6px 0 14px}
 .prod .row{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
-.prod b{font-family:"DM Serif Display",serif;font-size:24px;font-weight:400;white-space:nowrap}
+.prod b{font-family:"DM Serif Display",serif;font-size:30px;font-weight:400;white-space:nowrap}
 .prod .btn{min-height:40px;padding:8px 18px;font-size:15px}
 .prod .lnk{font-weight:600;font-size:15px;white-space:nowrap}
 .prod .soon{color:var(--soft);font-weight:600;font-size:15px}
@@ -205,14 +205,15 @@ const SITE = {
 };
 
 /* Produk: salin satu blok { ... } untuk tambah ebook atau produk baru.
-   colors: [kulit, gelap, aksen]; motif: "heart", "growth", "mind"; soon: true jika belum lancar */
+   colors: [kulit, gelap, aksen]; motif: "heart", "growth", "mind"; soon: true jika belum lancar
+   image: gambar kulit dalam folder images (jika tiada, kulit dilukis automatik) */
 const PRODUCTS = [
-  { title: "Psychology of Love", desc: "Fahami cinta, bukan sekadar merasainya.", price: "RM14.90",
+  { title: "Psychology of Love", desc: "Memahami cinta melalui sains: dari crush, angau, gaduh dan putus, hingga cinta yang kekal lama.", price: "RM14.90",
     buyLink: "https://payhip.com/", landing: "https://psychology-of-love.onrender.com",
-    colors: ["#ffd9e2", "#4a0d26", "#ff5d6c"], motif: "heart" },
-  { title: "Jana Pendapatan From Zero", desc: "Mula buat duit tanpa modal, langkah demi langkah.", price: "RM9.90",
+    colors: ["#ffd9e2", "#4a0d26", "#ff5d6c"], motif: "heart", image: "images/psychology-of-love.jpg" },
+  { title: "Jana Pendapatan From Zero", desc: "Panduan praktikal dari RM0 ke pendapatan pertama anda, tanpa modal besar.", price: "RM9.90",
     buyLink: "https://payhip.com/", landing: "https://jana-pendapatan.onrender.com",
-    colors: ["#d7f5c4", "#0f3d2a", "#1fa463"], motif: "growth" }
+    colors: ["#d7f5c4", "#0f3d2a", "#1fa463"], motif: "growth", image: "images/jana-pendapatan.jpg" }
 ];
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -232,7 +233,7 @@ const cover = b => {
 
 document.getElementById("products").innerHTML = PRODUCTS.map(b => `
   <article class="prod">
-    ${cover(b)}
+    ${b.image ? `<img src="${esc(b.image)}" alt="Kulit ebook ${esc(b.title)}" width="120" loading="lazy">` : cover(b)}
     <div>
       <h3>${esc(b.title)}</h3>
       <p>${esc(b.desc)}</p>
