@@ -31,7 +31,7 @@ section{padding-block:clamp(48px,6vw,84px)}
 nav{position:sticky;top:0;z-index:5;background:var(--plum);color:#fff}
 nav .wrap{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;padding-block:12px}
 .logo{display:flex;align-items:center;gap:10px;font-family:"DM Serif Display",serif;font-size:23px;text-decoration:none;margin-right:auto}
-.logo svg{width:30px;height:30px}
+.logo img{width:44px;height:auto}
 nav .links{display:flex;gap:20px;flex-wrap:wrap}
 nav .links a{text-decoration:none;opacity:.85;padding:8px 0}
 nav .links a:hover{opacity:1}
@@ -83,6 +83,7 @@ a:focus-visible{outline:3px solid #ffb3bc;outline-offset:3px}
 footer{background:var(--plum);color:#d8c8e6;font-size:15px;padding-block:40px 24px}
 footer .grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:24px}
 footer h3{color:#fff;font-size:22px;margin-bottom:8px}
+.flogo{width:88px;height:auto;margin-bottom:12px}
 footer ul{list-style:none;padding:0;margin:0}
 footer li{margin-bottom:6px}
 footer a{color:#fff}
@@ -95,7 +96,7 @@ footer a{color:#fff}
 <body>
 
 <nav><div class="wrap">
-  <a class="logo" href="#"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#ffb3bc" stroke-width="2"/><path d="M16 5l4 11-4 11-4-11Z" fill="#ff5d6c"/><path d="M16 16 12 16 16 27Z" fill="#fff" opacity=".9"/></svg><span class="site-name">Jelajah Minda</span></a>
+  <a class="logo" href="#"><img src="images/logo-sm.png" alt="" width="44" height="43"><span class="site-name">Jelajah Minda</span></a>
   <div class="links"><a href="#tentang">Tentang</a><a href="#topik">Topik</a><a href="#produk">Produk</a><a href="#hubungi">Hubungi</a></div>
 </div></nav>
 
@@ -189,7 +190,7 @@ footer a{color:#fff}
 
 <footer id="hubungi"><div class="wrap">
   <div class="grid">
-    <div><h3 class="site-name">Jelajah Minda</h3><p>Meneroka cinta, duit dan diri sendiri dengan bahasa yang mudah.</p></div>
+    <div><img class="flogo" src="images/logo-sm.png" alt="Logo Jelajah Minda" width="88" height="86"><h3 class="site-name">Jelajah Minda</h3><p>Meneroka cinta, duit dan diri sendiri dengan bahasa yang mudah.</p></div>
     <div><h3>Pautan</h3><ul><li><a href="#tentang">Tentang</a></li><li><a href="#topik">Topik</a></li><li><a href="#produk">Produk</a></li></ul></div>
     <div><h3>Hubungi</h3><ul><li>Emel: <a class="mail"></a></li></ul></div>
   </div>
