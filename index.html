@@ -4,9 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="A5Ro0yHyZjUuvcHS-SuKCCAWUpmIEhm0WW-d_n9us8E" />
-<title>Jelajah Minda</title>
+<title>Jelajah Minda | Psikologi untuk Hidup Harian</title>
 <link rel="canonical" href="https://jelajahminda.onrender.com/">
-<meta name="description" content="Jelajah Minda: meneroka cinta, duit dan diri sendiri dengan bahasa yang mudah.">
+<meta name="description" content="Jelajah Minda menerangkan psikologi duit, cinta dan diri dalam bahasa yang mudah. Artikel percuma dan ebook seperti Psychology of Love dan Jana Pendapatan From Zero.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jelajah Minda | Psikologi untuk Hidup Harian">
+<meta property="og:description" content="Psikologi duit, cinta dan diri dalam bahasa yang mudah.">
+<meta property="og:url" content="https://jelajahminda.onrender.com/">
+<meta property="og:image" content="https://jelajahminda.onrender.com/images/logo-full.png">
+<link rel="icon" href="images/logo-sm.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -91,6 +97,15 @@ footer li{margin-bottom:6px}
 footer a{color:#fff}
 .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:16px;font-size:13px}
 .note{font-size:13px;color:var(--soft);margin-top:16px}
+.tagline{font-weight:700;color:#ffb3bc;margin:-8px 0 24px;font-size:16px}
+.head p a{font-weight:700;color:var(--ink)}
+.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.art{display:flex;flex-direction:column;gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:26px;text-decoration:none}
+.art:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.atag{font-size:14px;font-weight:700;color:#1fa463}
+.art h3{font-size:26px}
+.art p{color:var(--soft);margin:0;font-size:15px}
+.ameta{font-size:14px;color:var(--soft);margin-top:auto;padding-top:6px}
 .wait{margin:20px 0 0;max-width:none;padding:14px 18px;border-radius:14px;background:color-mix(in srgb,var(--coral) 10%,transparent);border:1px solid color-mix(in srgb,var(--coral) 35%,transparent);font-size:15px}
 @media(max-width:860px){.hero .wrap,.about{grid-template-columns:minmax(0,1fr)}.tgrid{grid-template-columns:minmax(0,1fr)}.values{grid-template-columns:minmax(0,1fr)}footer .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:600px){nav .links{display:none}footer .grid{grid-template-columns:minmax(0,1fr)}.ctas .btn{flex:1}}
@@ -100,14 +115,15 @@ footer a{color:#fff}
 
 <nav><div class="wrap">
   <a class="logo" href="#"><img src="images/logo-sm.png" alt="" width="44" height="43"><span class="site-name">Jelajah Minda</span></a>
-  <div class="links"><a href="#tentang">Tentang</a><a href="#topik">Topik</a><a href="#produk">Produk</a><a href="#hubungi">Hubungi</a></div>
+  <div class="links"><a href="#tentang">Tentang</a><a href="#topik">Topik</a><a href="blog/">Blog</a><a href="#produk">Produk</a><a href="#hubungi">Hubungi</a></div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
   <div>
-    <h1>Jelajah minda, <span>kenali diri</span> dengan lebih dalam</h1>
-    <p>Jelajah Minda berkongsi ilmu psikologi, hubungan dan kewangan dalam bahasa yang mudah, supaya anda faham kenapa anda berfikir, merasa dan bertindak seperti sekarang, dan boleh mula berubah.</p>
-    <div class="ctas"><a class="btn" href="#topik">Mula meneroka</a><a class="btn ghost" href="#produk">Lihat produk</a></div>
+    <h1>Psikologi untuk hidup harian</h1>
+    <p>Kenapa kita berbelanja walaupun mahu menyimpan? Kenapa kita tertarik pada orang yang sama berulang kali? Jelajah Minda menerangkan cara minda bekerja dalam bahasa yang mudah, supaya anda boleh faham diri dan mula berubah.</p>
+    <p class="tagline">Fikir · Belajar · Berkembang</p>
+    <div class="ctas"><a class="btn" href="blog/">Baca artikel</a><a class="btn ghost" href="#produk">Lihat ebook</a></div>
   </div>
   <div class="map">
     <svg viewBox="30 10 560 410" role="img" aria-label="Peta Jelajah Minda: pulau Cinta, Duit dan Diri disambung oleh satu laluan">
@@ -151,8 +167,8 @@ footer a{color:#fff}
 <section id="tentang"><div class="wrap about">
   <h2>Tentang Jelajah Minda</h2>
   <div>
-    <p class="big">Kami percaya setiap orang boleh hidup dengan lebih tenang bila mereka faham cara minda sendiri bekerja.</p>
-    <p>Jelajah Minda bermula sebagai ruang untuk berkongsi apa yang dipelajari tentang psikologi manusia: kenapa kita jatuh cinta dengan orang tertentu, kenapa duit selalu tak cukup, dan kenapa kita mengulang tabiat yang sama. Semua diterangkan dengan contoh kehidupan seharian di Malaysia.</p>
+    <p class="big">Duit, cinta dan tabiat nampak macam tiga hal berbeza. Sebenarnya semuanya dikawal oleh minda yang sama.</p>
+    <p>Kita boros bukan semata-mata kerana tak pandai kira. Kita memilih pasangan yang salah bukan semata-mata kerana nasib. Di sebalik setiap keputusan ada corak fikiran yang boleh difahami. Jelajah Minda meneroka corak-corak itu dengan contoh kehidupan seharian di Malaysia, supaya anda boleh mengubahnya.</p>
   </div>
   <div class="values">
     <div><strong>Mudah difahami</strong><p>Tiada jargon. Konsep berat diterangkan macam berbual dengan kawan.</p></div>
@@ -162,31 +178,39 @@ footer a{color:#fff}
 </div></section>
 
 <section class="topics" id="topik"><div class="wrap">
-  <div class="head"><h2>Apa yang kami terokai</h2><p>Tiga pulau dalam peta Jelajah Minda. Pilih yang paling dekat dengan hidup anda sekarang.</p></div>
+  <div class="head"><h2>Satu minda, tiga pulau</h2><p>Setiap topik diteroka dari sudut yang sama: kenapa minda kita bertindak begitu, dan apa yang boleh diubah.</p></div>
   <div class="tgrid">
     <div class="topic">
       <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#ffd9e2"/><path d="M32 46c-11-8-16-13-16-19a8 8 0 0 1 16-3a8 8 0 0 1 16 3c0 6-5 11-16 19Z" fill="#ff5d6c"/></svg>
-      <h3>Cinta &amp; hubungan</h3>
-      <p>Faham cara kita menyayangi, memilih pasangan dan berdepan konflik.</p>
+      <h3>Psikologi cinta</h3>
+      <p>Kenapa kita menyayangi, memilih pasangan dan bergaduh dengan cara tertentu.</p>
       <ul><li>Gaya keterikatan</li><li>Bahasa kasih sayang</li><li>Pulih selepas putus cinta</li></ul>
     </div>
     <div class="topic">
       <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#d7f5c4"/><g fill="#1fa463"><rect x="18" y="36" width="7" height="10" rx="1"/><rect x="28" y="28" width="7" height="18" rx="1"/><rect x="38" y="19" width="7" height="27" rx="1"/></g></svg>
-      <h3>Duit &amp; kerjaya</h3>
-      <p>Bina pendapatan dan tabiat kewangan yang sihat, walaupun bermula dari kosong.</p>
-      <ul><li>Psikologi wang</li><li>Pendapatan sampingan</li><li>Produk digital</li></ul>
+      <h3>Psikologi duit</h3>
+      <p>Kenapa kita berbelanja, menyimpan dan takut mencuba dengan cara tertentu.</p>
+      <ul><li>Tabiat berbelanja</li><li>Takut mula buat duit</li><li>Mindset dari zero</li></ul>
     </div>
     <div class="topic">
       <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#e6dcf2"/><circle cx="32" cy="32" r="14" fill="#8f6bc1"/><circle cx="32" cy="32" r="6" fill="#fff"/></svg>
-      <h3>Diri &amp; minda</h3>
+      <h3>Psikologi diri</h3>
       <p>Kenali emosi, tabiat dan corak fikiran yang membentuk hidup anda.</p>
       <ul><li>Mengurus emosi</li><li>Membina tabiat</li><li>Keyakinan diri</li></ul>
     </div>
   </div>
 </div></section>
 
+<section class="topics" id="artikel"><div class="wrap">
+  <div class="head"><h2>Artikel terbaru</h2><p><a href="blog/">Lihat semua artikel →</a></p></div>
+  <div class="agrid">
+    <a class="art" href="blog/kenapa-takut-mula-buat-duit-sendiri.html"><span class="atag">Psikologi duit</span><h3>Kenapa kita takut mula buat duit sendiri?</h3><p>Empat perangkap minda yang menekan brek, dan cara kecil untuk melepasinya.</p><span class="ameta">5 minit bacaan</span></a>
+    <a class="art" href="blog/kenapa-duit-tak-cukup-walaupun-gaji-naik.html"><span class="atag">Psikologi duit</span><h3>Kenapa duit selalu tak cukup walaupun gaji naik?</h3><p>Empat sebab psikologi di sebalik hujung bulan yang sempit, dan langkah mudah untuk menyimpan.</p><span class="ameta">5 minit bacaan</span></a>
+  </div>
+</div></section>
+
 <section id="produk"><div class="wrap">
-  <div class="head"><h2>Produk Jelajah Minda</h2><p>Bahan bacaan untuk anda teroka lebih dalam, pada masa anda sendiri.</p></div>
+  <div class="head"><h2>Ebook Jelajah Minda</h2><p>Mahu teroka lebih dalam? Setiap ebook mengupas satu pulau dengan panduan langkah demi langkah.</p></div>
   <div class="pgrid" id="products"></div>
   <p class="wait"><strong>Nota:</strong> Selepas tekan "Dapatkan sekarang", halaman ebook mungkin mengambil masa sehingga 1 minit untuk dibuka. Sila tunggu sebentar, jangan tutup halaman.</p>
   
@@ -194,8 +218,8 @@ footer a{color:#fff}
 
 <footer id="hubungi"><div class="wrap">
   <div class="grid">
-    <div><img class="flogo" src="images/logo-sm.png" alt="Logo Jelajah Minda" width="88" height="86"><h3 class="site-name">Jelajah Minda</h3><p>Meneroka cinta, duit dan diri sendiri dengan bahasa yang mudah.</p></div>
-    <div><h3>Pautan</h3><ul><li><a href="#tentang">Tentang</a></li><li><a href="#topik">Topik</a></li><li><a href="#produk">Produk</a></li></ul></div>
+    <div><img class="flogo" src="images/logo-sm.png" alt="Logo Jelajah Minda" width="88" height="86"><h3 class="site-name">Jelajah Minda</h3><p>Psikologi untuk hidup harian.<br>Fikir · Belajar · Berkembang.</p></div>
+    <div><h3>Pautan</h3><ul><li><a href="#tentang">Tentang</a></li><li><a href="#topik">Topik</a></li><li><a href="blog/">Blog</a></li><li><a href="#produk">Produk</a></li></ul></div>
     <div><h3>Hubungi</h3><ul><li>Emel: <a class="mail"></a></li></ul></div>
   </div>
   <div class="copy">© <span id="yr"></span> <span class="site-name">Jelajah Minda</span>. Hak cipta terpelihara.</div>

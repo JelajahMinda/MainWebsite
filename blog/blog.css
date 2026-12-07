@@ -1,0 +1,68 @@
+/* VOICE calm reading room of the Jelajah Minda brand
+   IDEA a field journal from the map: each article is a page of notes from one island
+   PICTURE topic-coloured header band with the island's mark, title over it
+   COLOUR plum #2b1b3d nav and footer, coral #ff5d6c actions, money island green #d7f5c4 / #0f3d2a / #1fa463
+   TYPE DM Serif Display titles + Plus Jakarta Sans text, 17px reading size
+   LAYOUT one 68ch reading column; blog index is a list of article cards */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140d1c);--ink:light-dark(#1d1426,#f3ecf7);--soft:light-dark(#62566e,#bcaecb);--line:light-dark(#ece6f0,#2f2440);--card:light-dark(#faf8fc,#1e1529);--plum:#2b1b3d;--coral:#ff5d6c;--duit:light-dark(#e3f7d6,#13301f);--duitink:light-dark(#0f3d2a,#d7f5c4);--duitmark:#1fa463}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.read{max-width:720px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:var(--plum);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"DM Serif Display",serif;font-size:23px;text-decoration:none;margin-right:auto}
+.logo img{width:44px;height:auto}
+nav .links{display:flex;gap:20px;flex-wrap:wrap}
+nav .links a{text-decoration:none;opacity:.85;padding:8px 0;font-size:16px}
+nav .links a:hover,nav .links a[aria-current]{opacity:1}
+a:focus-visible{outline:3px solid #ffb3bc;outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 22px;border-radius:999px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#ff4356}
+/* blog index */
+.bhead{background:var(--plum);color:#fff;padding-block:clamp(40px,6vw,72px)}
+.bhead h1{font-size:clamp(40px,5.5vw,64px)}
+.bhead p{color:#e0d2ec;font-size:18px;margin:14px 0 0;max-width:36em}
+.list{padding-block:clamp(36px,5vw,64px);display:grid;gap:20px}
+.post{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:center;padding:20px;border:1px solid var(--line);border-radius:22px;background:var(--card);text-decoration:none}
+.post:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.thumb{aspect-ratio:1;border-radius:16px;display:grid;place-items:center;background:var(--duit)}
+.thumb svg{width:64%}
+.tag{display:inline-block;font-size:14px;font-weight:700;color:var(--duitmark)}
+.post h2{font-size:clamp(24px,2.6vw,30px);margin:4px 0 8px}
+.post p{margin:0;color:var(--soft);font-size:16px}
+.meta{font-size:14px;color:var(--soft);margin-top:10px}
+/* article */
+.ahead{background:var(--duit);color:var(--duitink);padding-block:clamp(36px,5vw,64px) 0;overflow:hidden}
+.ahead .read{display:grid;gap:14px}
+.crumb{font-size:15px;color:var(--duitink);opacity:.8;text-decoration:none}
+.ahead h1{font-size:clamp(36px,5vw,54px)}
+.ahead .meta{color:var(--duitink);opacity:.8;margin:0}
+.ahead svg{width:100%;height:auto;margin-top:12px}
+article{padding-block:clamp(32px,5vw,56px)}
+article p,article li{max-width:68ch}
+article p{margin:0 0 18px}
+.lead{font-size:20px;line-height:1.6}
+article h2{font-size:clamp(26px,3vw,32px);margin:40px 0 14px}
+article ul,article ol{padding-left:22px;margin:0 0 18px}
+article li{margin-bottom:8px}
+article strong{color:var(--ink)}
+.aside{border-left:3px solid var(--duitmark);padding:4px 0 4px 18px;margin:28px 0;color:var(--soft)}
+.cta{margin:44px 0 8px;padding:26px;border-radius:22px;background:var(--card);border:1px solid var(--line);display:grid;grid-template-columns:110px minmax(0,1fr);gap:22px;align-items:center}
+.cta img{width:110px;border-radius:4px;box-shadow:4px 6px 0 rgba(0,0,0,.15)}
+.cta h3{font-size:24px;margin-bottom:6px}
+.cta p{margin:0 0 14px;color:var(--soft);font-size:16px}
+.cta small{display:block;margin-top:10px;color:var(--soft);font-size:13px}
+.more{border-top:1px solid var(--line);padding-top:28px;margin-top:40px}
+.more h2{font-size:26px;margin:0 0 12px}
+.more a{display:block;font-weight:600;padding:8px 0}
+.note{font-size:14px;color:var(--soft);margin-top:24px}
+footer{background:var(--plum);color:#d8c8e6;font-size:15px;padding-block:28px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap}
+footer a{color:#fff}
+@media(max-width:600px){nav .links{gap:14px}nav .links a{font-size:15px}.post{grid-template-columns:minmax(0,1fr)}.thumb{aspect-ratio:3/1}.thumb svg{width:auto;height:70%}.cta{grid-template-columns:minmax(0,1fr)}.cta img{width:96px}}
