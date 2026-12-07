@@ -97,6 +97,7 @@ footer li{margin-bottom:6px}
 footer a{color:#fff}
 .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:16px;font-size:13px}
 .note{font-size:13px;color:var(--soft);margin-top:16px}
+.tlink{margin-top:auto;padding-top:8px;font-weight:700;font-size:15px;color:var(--ink)}
 .tagline{font-weight:700;color:#ffb3bc;margin:-8px 0 24px;font-size:16px}
 .head p a{font-weight:700;color:var(--ink)}
 .agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
@@ -108,8 +109,16 @@ footer a{color:#fff}
 .ameta{font-size:14px;color:var(--soft);margin-top:auto;padding-top:6px}
 .wait{margin:20px 0 0;max-width:none;padding:14px 18px;border-radius:14px;background:color-mix(in srgb,var(--coral) 10%,transparent);border:1px solid color-mix(in srgb,var(--coral) 35%,transparent);font-size:15px}
 @media(max-width:860px){.hero .wrap,.about{grid-template-columns:minmax(0,1fr)}.tgrid{grid-template-columns:minmax(0,1fr)}.values{grid-template-columns:minmax(0,1fr)}footer .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-@media(max-width:600px){nav .links{display:none}footer .grid{grid-template-columns:minmax(0,1fr)}.ctas .btn{flex:1}}
+@media(max-width:600px){nav .links{width:100%;gap:16px;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}nav .links a{flex:none;padding:4px 0;font-size:15px}footer .grid{grid-template-columns:minmax(0,1fr)}.ctas .btn{flex:1}}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://jelajahminda.onrender.com/#org","name":"Jelajah Minda","url":"https://jelajahminda.onrender.com/","logo":"https://jelajahminda.onrender.com/images/logo-full.png","email":"officialjelajahminda@gmail.com","slogan":"Fikir · Belajar · Berkembang"},
+{"@type":"WebSite","@id":"https://jelajahminda.onrender.com/#website","name":"Jelajah Minda","url":"https://jelajahminda.onrender.com/","inLanguage":"ms","publisher":{"@id":"https://jelajahminda.onrender.com/#org"}},
+{"@type":"Product","name":"Psychology of Love","description":"Ebook: memahami cinta melalui sains, dari crush, angau, gaduh dan putus, hingga cinta yang kekal lama.","image":"https://jelajahminda.onrender.com/images/psychology-of-love.jpg","brand":{"@id":"https://jelajahminda.onrender.com/#org"},"offers":{"@type":"Offer","price":"14.90","priceCurrency":"MYR","availability":"https://schema.org/InStock","url":"https://psychology-of-love.onrender.com"}},
+{"@type":"Product","name":"Jana Pendapatan From Zero","description":"Ebook: panduan praktikal dari RM0 ke pendapatan pertama anda, tanpa modal besar.","image":"https://jelajahminda.onrender.com/images/jana-pendapatan.jpg","brand":{"@id":"https://jelajahminda.onrender.com/#org"},"offers":{"@type":"Offer","price":"9.90","priceCurrency":"MYR","availability":"https://schema.org/InStock","url":"https://jana-pendapatan.onrender.com"}}
+]}
+</script>
 </head>
 <body>
 
@@ -185,12 +194,14 @@ footer a{color:#fff}
       <h3>Psikologi cinta</h3>
       <p>Kenapa kita menyayangi, memilih pasangan dan bergaduh dengan cara tertentu.</p>
       <ul><li>Gaya keterikatan</li><li>Bahasa kasih sayang</li><li>Pulih selepas putus cinta</li></ul>
+      <a class="tlink" href="blog/psikologi-cinta.html">Artikel psikologi cinta →</a>
     </div>
     <div class="topic">
       <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#d7f5c4"/><g fill="#1fa463"><rect x="18" y="36" width="7" height="10" rx="1"/><rect x="28" y="28" width="7" height="18" rx="1"/><rect x="38" y="19" width="7" height="27" rx="1"/></g></svg>
       <h3>Psikologi duit</h3>
       <p>Kenapa kita berbelanja, menyimpan dan takut mencuba dengan cara tertentu.</p>
       <ul><li>Tabiat berbelanja</li><li>Takut mula buat duit</li><li>Mindset dari zero</li></ul>
+      <a class="tlink" href="blog/psikologi-duit.html">Artikel psikologi duit →</a>
     </div>
     <div class="topic">
       <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#e6dcf2"/><circle cx="32" cy="32" r="14" fill="#8f6bc1"/><circle cx="32" cy="32" r="6" fill="#fff"/></svg>
