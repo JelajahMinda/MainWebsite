@@ -9,7 +9,7 @@
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-4W8M5F3Z3E');
 /* Kira klik ke landing page ebook sebagai event "klik_ebook" */
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="psychology-of-love.onrender.com"],a[href*="jana-pendapatan.onrender.com"]');if(!a)return;gtag('event','klik_ebook',{ebook:a.href.indexOf('psychology-of-love')>-1?'Psychology of Love':'Jana Pendapatan From Zero',halaman:location.pathname});});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="psychology-of-love.onrender.com"],a[href*="jana-pendapatan.onrender.com"],a[href*="buat-duit-guna-ai.onrender.com"]');if(!a)return;var h=a.href;gtag('event','klik_ebook',{ebook:h.indexOf('psychology-of-love')>-1?'Psychology of Love':h.indexOf('buat-duit-guna-ai')>-1?'Buat Duit Guna AI':'Jana Pendapatan From Zero',halaman:location.pathname});});
 </script>
 <meta name="google-site-verification" content="A5Ro0yHyZjUuvcHS-SuKCCAWUpmIEhm0WW-d_n9us8E" />
 <title>Jelajah Minda | Psikologi untuk Hidup Harian</title>
@@ -86,9 +86,12 @@ a:focus-visible{outline:3px solid #ffb3bc;outline-offset:3px}
 .topic h3{font-size:26px}
 .topic p{color:var(--soft);margin:0;font-size:15px}
 .topic ul{margin:4px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
-.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
-.prod{display:grid;grid-template-columns:clamp(110px,28%,170px) minmax(0,1fr);gap:22px;align-items:center;border:1px solid var(--line);border-radius:22px;padding:22px;background:var(--card)}
-.prod svg,.prod img{width:100%;height:auto;display:block;border-radius:4px;box-shadow:4px 6px 0 rgba(0,0,0,.15)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:24px}
+.prod{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--card)}
+.prod .pc{display:grid;place-items:center;padding:28px 0 24px}
+.prod .pb{display:flex;flex-direction:column;flex:1;padding:4px 22px 22px}
+.prod .row{margin-top:auto}
+.prod svg,.prod img{height:212px;width:auto;display:block;border-radius:4px;box-shadow:4px 6px 0 rgba(0,0,0,.15)}
 .prod h3{font-size:26px}
 .prod p{color:var(--soft);font-size:15px;margin:6px 0 14px}
 .prod .row{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
@@ -124,7 +127,8 @@ footer a{color:#fff}
 {"@type":"Organization","@id":"https://jelajahminda.onrender.com/#org","name":"Jelajah Minda","url":"https://jelajahminda.onrender.com/","logo":"https://jelajahminda.onrender.com/images/logo-full.png","email":"officialjelajahminda@gmail.com","slogan":"Fikir · Belajar · Berkembang"},
 {"@type":"WebSite","@id":"https://jelajahminda.onrender.com/#website","name":"Jelajah Minda","url":"https://jelajahminda.onrender.com/","inLanguage":"ms","publisher":{"@id":"https://jelajahminda.onrender.com/#org"}},
 {"@type":"Product","name":"Psychology of Love","description":"Ebook: memahami cinta melalui sains, dari crush, angau, gaduh dan putus, hingga cinta yang kekal lama.","image":"https://jelajahminda.onrender.com/images/psychology-of-love.jpg","brand":{"@id":"https://jelajahminda.onrender.com/#org"},"offers":{"@type":"Offer","price":"14.90","priceCurrency":"MYR","availability":"https://schema.org/InStock","url":"https://psychology-of-love.onrender.com"}},
-{"@type":"Product","name":"Jana Pendapatan From Zero","description":"Ebook: panduan praktikal dari RM0 ke pendapatan pertama anda, tanpa modal besar.","image":"https://jelajahminda.onrender.com/images/jana-pendapatan.jpg","brand":{"@id":"https://jelajahminda.onrender.com/#org"},"offers":{"@type":"Offer","price":"9.90","priceCurrency":"MYR","availability":"https://schema.org/InStock","url":"https://jana-pendapatan.onrender.com"}}
+{"@type":"Product","name":"Jana Pendapatan From Zero","description":"Ebook: panduan praktikal dari RM0 ke pendapatan pertama anda, tanpa modal besar.","image":"https://jelajahminda.onrender.com/images/jana-pendapatan.jpg","brand":{"@id":"https://jelajahminda.onrender.com/#org"},"offers":{"@type":"Offer","price":"9.90","priceCurrency":"MYR","availability":"https://schema.org/InStock","url":"https://jana-pendapatan.onrender.com"}},
+{"@type":"Product","name":"Buat Duit Guna AI","description":"Ebook: cara orang biasa menjana pendapatan sampingan dan sepenuh masa dengan AI, langkah demi langkah, tanpa perlu pandai coding.","image":"https://jelajahminda.onrender.com/images/buat-duit-guna-ai.jpg","brand":{"@id":"https://jelajahminda.onrender.com/#org"},"offers":{"@type":"Offer","price":"17.90","priceCurrency":"MYR","availability":"https://schema.org/InStock","url":"https://buat-duit-guna-ai.onrender.com"}}
 ]}
 </script>
 </head>
@@ -261,7 +265,10 @@ const PRODUCTS = [
     colors: ["#ffd9e2", "#4a0d26", "#ff5d6c"], motif: "heart", image: "images/psychology-of-love.jpg" },
   { title: "Jana Pendapatan From Zero", desc: "Panduan praktikal dari RM0 ke pendapatan pertama anda, tanpa modal besar.", price: "RM9.90",
     buyLink: "https://payhip.com/", landing: "https://jana-pendapatan.onrender.com",
-    colors: ["#d7f5c4", "#0f3d2a", "#1fa463"], motif: "growth", image: "images/jana-pendapatan.jpg" }
+    colors: ["#d7f5c4", "#0f3d2a", "#1fa463"], motif: "growth", image: "images/jana-pendapatan.jpg" },
+  { title: "Buat Duit Guna AI", desc: "Cara orang biasa menjana pendapatan sampingan dan sepenuh masa dengan AI, langkah demi langkah, tanpa perlu pandai coding.", price: "RM17.90",
+    buyLink: "", landing: "https://buat-duit-guna-ai.onrender.com",
+    colors: ["#d6f0ea", "#0f4d45", "#e2a21e"], motif: "growth", image: "images/buat-duit-guna-ai.jpg" }
 ];
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -281,8 +288,8 @@ const cover = b => {
 
 document.getElementById("products").innerHTML = PRODUCTS.map(b => `
   <article class="prod">
-    ${b.image ? `<img src="${esc(b.image)}" alt="Kulit ebook ${esc(b.title)}" width="120" loading="lazy">` : cover(b)}
-    <div>
+    <div class="pc" style="background:color-mix(in srgb,${esc(b.colors[0])} 55%,transparent)">${b.image ? `<img src="${esc(b.image)}" alt="Kulit ebook ${esc(b.title)}" width="150" loading="lazy">` : cover(b)}</div>
+    <div class="pb">
       <h3>${esc(b.title)}</h3>
       <p>${esc(b.desc)}</p>
       <div class="row">${b.soon ? `<span class="soon">Akan datang</span>` : `
