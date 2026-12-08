@@ -5,8 +5,9 @@
    TYPE DM Serif Display titles + Plus Jakarta Sans text, 17px reading size
    LAYOUT one 68ch reading column; blog index is a list of article cards */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#140d1c);--ink:light-dark(#1d1426,#f3ecf7);--soft:light-dark(#62566e,#bcaecb);--line:light-dark(#ece6f0,#2f2440);--card:light-dark(#faf8fc,#1e1529);--plum:#2b1b3d;--coral:#ff5d6c;--duit:light-dark(#e3f7d6,#13301f);--duitink:light-dark(#0f3d2a,#d7f5c4);--duitmark:#1fa463}
-/* Warna topik: --duit / --duitink / --duitmark ialah warna topik semasa. Tambah class t-cinta pada <body> artikel cinta, atau pada <a class="post"> dalam senarai blog. */
+/* Warna topik: --duit / --duitink / --duitmark ialah warna topik semasa. Tambah class t-cinta / t-diri pada <body> artikel cinta / diri, atau pada <a class="post"> dalam senarai blog. */
 .t-cinta{--duit:light-dark(#ffe3ea,#3a1220);--duitink:light-dark(#4a0d26,#ffd9e2);--duitmark:#d9475a}
+.t-diri{--duit:light-dark(#efe7f8,#261a36);--duitink:light-dark(#3a2357,#e6dcf2);--duitmark:#8f6bc1}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
