@@ -254,19 +254,39 @@ footer a{color:#fff}
 </div></section>
 
 <section class="hc" id="human-code"><div class="wrap">
-  <svg viewBox="0 0 420 360" role="img" aria-label="Kulit visualbook The Human Code: tiga pulau Diri, Cinta dan Duit dalam satu buku">
-    <ellipse cx="210" cy="330" rx="170" ry="18" fill="#000" opacity=".25"/>
-    <path d="M96 40 76 52v278l20-8Z" fill="#1a1026"/>
-    <rect x="96" y="30" width="236" height="292" rx="6" fill="#f6f0fb"/>
-    <rect x="96" y="30" width="236" height="292" rx="6" fill="none" stroke="#ffb3bc" stroke-width="2"/>
-    <path d="M150 196C170 160 190 150 214 156S258 182 272 156 262 110 240 104" fill="none" stroke="#2b1b3d" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
-    <ellipse cx="150" cy="200" rx="34" ry="20" fill="#ffd9e2"/><path d="M150 210c-8-6-12-10-12-14a6 6 0 0 1 12-2a6 6 0 0 1 12 2c0 4-4 8-12 14Z" fill="#ff5d6c"/>
-    <ellipse cx="276" cy="164" rx="34" ry="20" fill="#d7f5c4"/><g fill="#1fa463"><rect x="262" y="160" width="7" height="10" rx="1"/><rect x="272" y="153" width="7" height="17" rx="1"/><rect x="282" y="146" width="7" height="24" rx="1"/></g>
-    <ellipse cx="232" cy="100" rx="34" ry="20" fill="#e6dcf2"/><circle cx="232" cy="98" r="10" fill="#8f6bc1"/><circle cx="232" cy="98" r="4" fill="#fff"/>
-    <circle cx="214" cy="156" r="6" fill="#ff5d6c" stroke="#2b1b3d" stroke-width="2"/>
-    <text x="214" y="262" text-anchor="middle" font-family="DM Serif Display,serif" font-size="30" fill="#2b1b3d">The Human Code</text>
-    <text x="214" y="290" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#8f6bc1">DIRI · CINTA · DUIT</text>
-    <g transform="rotate(14 360 60)"><circle cx="360" cy="60" r="34" fill="#ff5d6c"/><text x="360" y="56" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="11" font-weight="700" fill="#fff">COMING</text><text x="360" y="71" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="11" font-weight="700" fill="#fff">SOON</text></g>
+  <svg viewBox="0 0 420 400" role="img" aria-label="Kulit visualbook The Human Code: siluet kepala manusia dengan tiga bulatan Diri, Cinta dan Duit yang bertindih">
+    <defs>
+      <linearGradient id="hcBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3e2858"/><stop offset=".55" stop-color="#21142f"/><stop offset="1" stop-color="#130b1c"/></linearGradient>
+      <linearGradient id="hcGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e3b0"/><stop offset=".5" stop-color="#d9a94e"/><stop offset="1" stop-color="#f3d58e"/></linearGradient>
+      <linearGradient id="hcShine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <clipPath id="hcHead"><path d="M214 92c-46 0-80 34-80 78 0 24 9 42 22 56l-4 34c-1 8 5 14 13 14h37v20h62l4-34h24c8 0 13-7 12-14l-4-20 14-6c6-3 7-10 3-15l-14-20c0-56-37-93-89-93Z"/></clipPath>
+    </defs>
+    <ellipse cx="214" cy="376" rx="150" ry="14" fill="#000" opacity=".35"/>
+    <path d="M330 28h8a6 6 0 0 1 6 6v322a6 6 0 0 1-6 6h-8Z" fill="#efe6d6"/>
+    <path d="M332 34v322M336 34v322M340 36v318" stroke="#cbbfa9" stroke-width=".8"/>
+    <rect x="84" y="22" width="250" height="342" rx="6" fill="url(#hcBg)"/>
+    <rect x="84" y="22" width="14" height="342" fill="#000" opacity=".25"/>
+    <rect x="104" y="36" width="216" height="314" rx="3" fill="none" stroke="url(#hcGold)" stroke-width="1.2" opacity=".8"/>
+    <text x="214" y="64" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="9" font-weight="700" letter-spacing="4" fill="url(#hcGold)">VISUALBOOK</text>
+    <g transform="translate(36 8) scale(.82)">
+    <g clip-path="url(#hcHead)">
+      <rect x="120" y="80" width="200" height="220" fill="#2b1b3d"/>
+      <g style="mix-blend-mode:screen">
+        <circle cx="198" cy="160" r="44" fill="#8f6bc1" opacity=".9"/>
+        <circle cx="180" cy="208" r="44" fill="#ff5d6c" opacity=".85"/>
+        <circle cx="230" cy="204" r="44" fill="#1fa463" opacity=".85"/>
+      </g>
+      <g fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1"><circle cx="203" cy="190" r="70"/><circle cx="203" cy="190" r="90"/><circle cx="203" cy="190" r="110"/></g>
+    </g>
+    <path d="M214 92c-46 0-80 34-80 78 0 24 9 42 22 56l-4 34c-1 8 5 14 13 14h37v20h62l4-34h24c8 0 13-7 12-14l-4-20 14-6c6-3 7-10 3-15l-14-20c0-56-37-93-89-93Z" fill="none" stroke="url(#hcGold)" stroke-width="2"/>
+    <circle cx="203" cy="190" r="5" fill="#fff"/>
+    </g>
+    <text x="214" y="290" text-anchor="middle" font-family="DM Serif Display,serif" font-size="27" fill="#fff">The Human Code</text>
+    <text x="214" y="312" text-anchor="middle" font-family="DM Serif Display,serif" font-style="italic" font-size="12" fill="#d8c8e6">Satu minda, tiga pulau</text>
+    <path d="M164 328h100" stroke="url(#hcGold)" stroke-width="1"/>
+    <text x="214" y="343" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="8.5" font-weight="700" letter-spacing="3.5" fill="#d8c8e6">DIRI · CINTA · DUIT</text>
+    <rect x="84" y="22" width="250" height="342" rx="6" fill="url(#hcShine)"/>
+    <g transform="rotate(12 352 54)"><circle cx="352" cy="54" r="34" fill="url(#hcGold)"/><circle cx="352" cy="54" r="29" fill="none" stroke="#2b1b3d" stroke-width="1" stroke-dasharray="2 3"/><text x="352" y="51" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="10.5" font-weight="700" fill="#2b1b3d">COMING</text><text x="352" y="65" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="10.5" font-weight="700" fill="#2b1b3d">SOON</text></g>
   </svg>
   <div>
     <span class="pill">Coming soon</span>
