@@ -412,7 +412,7 @@ document.getElementById("yr").textContent = new Date().getFullYear();
 /* The Human Code: borang nama + emel.
    HC_SHEET_URL: tampal Web app URL Google Apps Script (berakhir /exec) supaya data masuk ke Google Sheet.
    Jika kosong, setiap pendaftaran dihantar ke emel SITE.email melalui FormSubmit. */
-const HC_SHEET_URL = "";
+const HC_SHEET_URL = "https://script.google.com/macros/s/AKfycby5f4fO60GbEHe9mUyIP5d2LOyojc3d60NnlduTdYcRAMk0KKKXeDvNEjZyMj2wLNmSHg/exec";
 (function(){
   const d=document.getElementById("hcDialog"), f=document.getElementById("hcForm"), m=document.getElementById("hcMsg"), done=document.getElementById("hcDone");
   if(!d) return;
