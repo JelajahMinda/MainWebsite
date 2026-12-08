@@ -113,6 +113,23 @@ a:focus-visible{outline:3px solid #ffb3bc;outline-offset:3px}
 .hc li b{color:#fff;min-width:4.5em}
 .hc li i{width:12px;height:12px;border-radius:50%;flex:none;transform:translateY(1px)}
 @media (max-width:760px){.hc .wrap{grid-template-columns:1fr}.hc svg{max-width:300px}}
+.hcd{border:0;border-radius:8px;padding:0;width:min(440px,calc(100% - 32px));background:#0d131c;color:#fff;box-shadow:0 30px 80px rgba(0,0,0,.6);border-top:4px solid #c8102e}
+.hcd::backdrop{background:rgba(4,6,10,.75)}
+.hcd form,.hcd .done{padding:30px 28px 26px;display:flex;flex-direction:column;gap:14px;position:relative}
+.hcd h3{font-family:Oswald,Impact,sans-serif;font-weight:700;text-transform:uppercase;font-size:28px;line-height:1.05;padding-right:28px}
+.hcd h3 em{font-style:normal;color:#e3192b}
+.hcd p{color:#c9d3de;margin:0;font-size:15px}
+.hcd label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14px}
+.hcd input{font:inherit;font-size:16px;padding:12px 14px;border-radius:4px;border:1px solid #2c3a4d;background:#04060a;color:#fff}
+.hcd input:focus{outline:2px solid #e3192b;outline-offset:1px}
+.hcd .btn{border:0;cursor:pointer;font:inherit;font-weight:700;background:#c8102e;border-radius:4px;text-transform:uppercase;letter-spacing:.04em}
+.hcd .btn:disabled{opacity:.6;cursor:wait}
+.hcd .x{position:absolute;top:12px;right:14px;background:none;border:0;color:#c9d3de;font-size:28px;line-height:1;cursor:pointer;padding:4px 8px}
+.hcd .msg:empty{display:none}
+.hcd .msg{color:#ff8a94}
+.hcd .hp{position:absolute;left:-9999px}
+.hcd [hidden]{display:none!important}
+.hc button.btn{border:0;cursor:pointer;font:inherit;font-weight:700}
 .prod .soon{color:var(--soft);font-weight:600;font-size:15px}
 footer{background:var(--plum);color:#d8c8e6;font-size:15px;padding-block:40px 24px}
 footer .grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:24px}
@@ -306,9 +323,27 @@ footer a{color:#fff}
       <li><i style="background:#1fa463"></i><b>Duit</b> Minda di sebalik berbelanja, menyimpan dan mencuba.</li>
       <li><i style="background:#fff"></i><b>Video</b> Setiap bab disertakan video penerangan, supaya anda boleh tonton, bukan sekadar baca.</li>
     </ul>
-    <a class="btn" href="mailto:officialjelajahminda@gmail.com?subject=Beritahu%20saya%20bila%20The%20Human%20Code%20keluar">Beritahu saya bila keluar</a>
+    <button type="button" class="btn" id="hcOpen">Beritahu saya bila release</button>
   </div>
 </div></section>
+<dialog class="hcd" id="hcDialog" aria-labelledby="hcdTitle">
+  <form id="hcForm" novalidate>
+    <button type="button" class="x" id="hcClose" aria-label="Tutup">×</button>
+    <h3 id="hcdTitle">Beritahu saya bila <em>The Human Code</em> release</h3>
+    <p>Isi nama dan emel. Kami akan emel anda sebaik sahaja ia dilancarkan.</p>
+    <label>Nama<input name="nama" autocomplete="name" required maxlength="80"></label>
+    <label>Emel<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+    <button class="btn" type="submit">Daftar</button>
+    <p class="msg" id="hcMsg" role="status"></p>
+  </form>
+  <div class="done" id="hcDone" hidden>
+    <h3>Terima kasih!</h3>
+    <p>Nama anda dah masuk senarai. Kami akan emel anda bila The Human Code release.</p>
+    <button type="button" class="btn" id="hcOk">Tutup</button>
+  </div>
+</dialog>
+
 
 <footer id="hubungi"><div class="wrap">
   <div class="grid">
@@ -373,6 +408,33 @@ document.getElementById("products").innerHTML = PRODUCTS.map(b => `
 document.querySelectorAll(".site-name").forEach(e => e.textContent = SITE.name);
 document.querySelectorAll(".mail").forEach(a => { a.href = "mailto:" + SITE.email; a.textContent = SITE.email; });
 document.getElementById("yr").textContent = new Date().getFullYear();
+
+/* The Human Code: borang nama + emel. Setiap pendaftaran dihantar ke emel SITE.email melalui FormSubmit. */
+(function(){
+  const d=document.getElementById("hcDialog"), f=document.getElementById("hcForm"), m=document.getElementById("hcMsg"), done=document.getElementById("hcDone");
+  if(!d) return;
+  document.getElementById("hcOpen").onclick=()=>{f.hidden=false;done.hidden=true;m.textContent="";d.showModal();f.nama.focus();if(window.gtag)gtag("event","human_code_buka_borang");};
+  document.getElementById("hcClose").onclick=()=>d.close();
+  document.getElementById("hcOk").onclick=()=>d.close();
+  d.addEventListener("click",e=>{if(e.target===d)d.close();});
+  f.addEventListener("submit",async e=>{
+    e.preventDefault();
+    const nama=f.nama.value.trim(), email=f.email.value.trim();
+    if(!nama){m.textContent="Sila isi nama anda.";f.nama.focus();return;}
+    if(!f.email.checkValidity()||!email){m.textContent="Sila isi emel yang sah.";f.email.focus();return;}
+    if(f._honey.value) return;
+    const b=f.querySelector("button[type=submit]"); b.disabled=true; b.textContent="Menghantar..."; m.textContent="";
+    try{
+      const r=await fetch("https://formsubmit.co/ajax/"+SITE.email,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
+        body:JSON.stringify({nama,email,_subject:"Daftar The Human Code: "+nama,_template:"table",_captcha:"false"})});
+      if(!r.ok) throw 0;
+      f.hidden=true; done.hidden=false; f.reset();
+      if(window.gtag) gtag("event","human_code_daftar");
+    }catch(_){
+      m.innerHTML='Maaf, ada masalah. Cuba lagi, atau emel kami di <a href="mailto:'+SITE.email+'">'+SITE.email+'</a>.';
+    }finally{ b.disabled=false; b.textContent="Daftar"; }
+  });
+})();
 }
 </script>
 </body>
