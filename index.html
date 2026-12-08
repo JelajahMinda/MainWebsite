@@ -23,7 +23,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <link rel="icon" href="images/logo-sm.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE warm, curious, personal brand that teaches
    IDEA an explorer's map of the mind: each topic is an island, the brand is the compass
@@ -98,15 +98,18 @@ a:focus-visible{outline:3px solid #ffb3bc;outline-offset:3px}
 .prod b{font-family:"DM Serif Display",serif;font-size:30px;font-weight:400;white-space:nowrap}
 .prod .btn{min-height:40px;padding:8px 18px;font-size:15px}
 .prod .lnk{font-weight:600;font-size:15px;white-space:nowrap}
-.hc{background:radial-gradient(80% 90% at 20% 30%,var(--plum2),var(--plum) 70%);color:#fff}
+.hc{background:radial-gradient(70% 90% at 25% 30%,#1c2838,#070a10 70%);color:#fff}
 .hc .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
 .hc svg{width:100%;max-width:420px;margin:0 auto}
-.hc .pill{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--coral);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
-.hc h2{font-size:clamp(40px,5vw,60px)}
-.hc .kicker{color:#ffb3bc;font-weight:600;margin:6px 0 16px}
-.hc p{color:#e0d2ec}
+.hc .pill{display:inline-block;padding:6px 14px;border-radius:2px;background:#c8102e;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.hc h2{font-family:Oswald,Impact,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(48px,6.5vw,84px);line-height:.95;letter-spacing:.01em}
+.hc h2 em{font-style:normal;color:#e3192b}
+.hc .btn{background:#c8102e;border-radius:4px;text-transform:uppercase;letter-spacing:.04em}
+.hc .btn:hover{background:#e3192b}
+.hc .kicker{margin-top:14px!important;color:#ff6b78;font-weight:600;margin:6px 0 16px}
+.hc p{color:#c9d3de}
 .hc ul{list-style:none;padding:0;margin:18px 0 24px;display:grid;gap:10px}
-.hc li{display:flex;gap:12px;align-items:baseline;color:#e0d2ec}
+.hc li{display:flex;gap:12px;align-items:baseline;color:#c9d3de}
 .hc li b{color:#fff;min-width:4.5em}
 .hc li i{width:12px;height:12px;border-radius:50%;flex:none;transform:translateY(1px)}
 @media (max-width:760px){.hc .wrap{grid-template-columns:1fr}.hc svg{max-width:300px}}
@@ -254,43 +257,46 @@ footer a{color:#fff}
 </div></section>
 
 <section class="hc" id="human-code"><div class="wrap">
-  <svg viewBox="0 0 420 400" role="img" aria-label="Kulit visualbook The Human Code: siluet kepala manusia dengan tiga bulatan Diri, Cinta dan Duit yang bertindih">
+  <svg viewBox="0 0 420 470" role="img" aria-label="Kulit visualbook The Human Code: siluet kepala manusia dalam gelap dengan tajuk merah dan putih">
     <defs>
-      <linearGradient id="hcBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3e2858"/><stop offset=".55" stop-color="#21142f"/><stop offset="1" stop-color="#130b1c"/></linearGradient>
-      <linearGradient id="hcGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e3b0"/><stop offset=".5" stop-color="#d9a94e"/><stop offset="1" stop-color="#f3d58e"/></linearGradient>
-      <linearGradient id="hcShine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-      <clipPath id="hcHead"><path d="M214 92c-46 0-80 34-80 78 0 24 9 42 22 56l-4 34c-1 8 5 14 13 14h37v20h62l4-34h24c8 0 13-7 12-14l-4-20 14-6c6-3 7-10 3-15l-14-20c0-56-37-93-89-93Z"/></clipPath>
+      <radialGradient id="hcBg" cx=".5" cy=".25" r=".9"><stop offset="0" stop-color="#2a3a4f"/><stop offset=".45" stop-color="#0f1722"/><stop offset="1" stop-color="#04060a"/></radialGradient>
+      <radialGradient id="hcGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff2d3a" stop-opacity=".55"/><stop offset="1" stop-color="#ff2d3a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="hcRim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fa6c9"/><stop offset=".35" stop-color="#7fa6c9" stop-opacity="0"/></linearGradient>
+      <linearGradient id="hcEdge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8cbb4"/><stop offset="1" stop-color="#a8987c"/></linearGradient>
+      <linearGradient id="hcFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04060a" stop-opacity="0"/><stop offset=".45" stop-color="#04060a" stop-opacity=".9"/><stop offset="1" stop-color="#04060a"/></linearGradient>
+      <clipPath id="hcCover"><rect x="70" y="20" width="270" height="400" rx="4"/></clipPath>
     </defs>
-    <ellipse cx="214" cy="376" rx="150" ry="14" fill="#000" opacity=".35"/>
-    <path d="M330 28h8a6 6 0 0 1 6 6v322a6 6 0 0 1-6 6h-8Z" fill="#efe6d6"/>
-    <path d="M332 34v322M336 34v322M340 36v318" stroke="#cbbfa9" stroke-width=".8"/>
-    <rect x="84" y="22" width="250" height="342" rx="6" fill="url(#hcBg)"/>
-    <rect x="84" y="22" width="14" height="342" fill="#000" opacity=".25"/>
-    <rect x="104" y="36" width="216" height="314" rx="3" fill="none" stroke="url(#hcGold)" stroke-width="1.2" opacity=".8"/>
-    <text x="214" y="64" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="9" font-weight="700" letter-spacing="4" fill="url(#hcGold)">VISUALBOOK</text>
-    <g transform="translate(36 8) scale(.82)">
-    <g clip-path="url(#hcHead)">
-      <rect x="120" y="80" width="200" height="220" fill="#2b1b3d"/>
-      <g style="mix-blend-mode:screen">
-        <circle cx="198" cy="160" r="44" fill="#8f6bc1" opacity=".9"/>
-        <circle cx="180" cy="208" r="44" fill="#ff5d6c" opacity=".85"/>
-        <circle cx="230" cy="204" r="44" fill="#1fa463" opacity=".85"/>
+    <ellipse cx="210" cy="448" rx="170" ry="14" fill="#000" opacity=".5"/>
+    <path d="M340 26l22 10v388l-22 0Z" fill="url(#hcEdge)"/>
+    <g stroke="#8b7b62" stroke-width=".7" opacity=".7"><path d="M344 30v392M349 32v390M354 34v388M358 36v386"/></g>
+    <rect x="70" y="20" width="270" height="400" rx="4" fill="url(#hcBg)"/>
+    <g clip-path="url(#hcCover)">
+      <g font-family="Plus Jakarta Sans,sans-serif" font-size="9" fill="#7fa6c9" opacity=".18" transform="translate(70 20)"><text x="40" y="60">01001000 01010101</text><text x="150" y="100">10110 0111</text><text x="50" y="140">01101101 01100001</text><text x="170" y="180">0110 1110</text><text x="30" y="220">01000011 01001111</text><text x="160" y="250">1101 0100</text></g>
+      <circle cx="205" cy="150" r="110" fill="url(#hcGlow)"/>
+      <g transform="translate(36 6) scale(.82)">
+      <path d="M205 62c-52 0-88 38-88 88 0 28 11 48 25 62l-5 40c-1 9 6 15 15 15h40v26h72l5-38h26c9 0 14-8 13-16l-5-22 15-7c7-3 8-11 3-16l-15-22c0-64-42-110-101-110Z" fill="#020305"/>
+      <path d="M205 62c-52 0-88 38-88 88 0 28 11 48 25 62l-5 40" fill="none" stroke="url(#hcRim)" stroke-width="2.5" opacity=".8"/>
+      <g fill="none" stroke-width="3" opacity=".95">
+        <circle cx="196" cy="130" r="22" stroke="#a98be0"/>
+        <circle cx="182" cy="156" r="22" stroke="#ff2d3a"/>
+        <circle cx="212" cy="155" r="22" stroke="#2fd17f"/>
       </g>
-      <g fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1"><circle cx="203" cy="190" r="70"/><circle cx="203" cy="190" r="90"/><circle cx="203" cy="190" r="110"/></g>
+      <circle cx="197" cy="147" r="4" fill="#fff"/>
+      </g>
+      <rect x="70" y="250" width="270" height="170" fill="url(#hcFade)"/>
     </g>
-    <path d="M214 92c-46 0-80 34-80 78 0 24 9 42 22 56l-4 34c-1 8 5 14 13 14h37v20h62l4-34h24c8 0 13-7 12-14l-4-20 14-6c6-3 7-10 3-15l-14-20c0-56-37-93-89-93Z" fill="none" stroke="url(#hcGold)" stroke-width="2"/>
-    <circle cx="203" cy="190" r="5" fill="#fff"/>
-    </g>
-    <text x="214" y="290" text-anchor="middle" font-family="DM Serif Display,serif" font-size="27" fill="#fff">The Human Code</text>
-    <text x="214" y="312" text-anchor="middle" font-family="DM Serif Display,serif" font-style="italic" font-size="12" fill="#d8c8e6">Satu minda, tiga pulau</text>
-    <path d="M164 328h100" stroke="url(#hcGold)" stroke-width="1"/>
-    <text x="214" y="343" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="8.5" font-weight="700" letter-spacing="3.5" fill="#d8c8e6">DIRI · CINTA · DUIT</text>
-    <rect x="84" y="22" width="250" height="342" rx="6" fill="url(#hcShine)"/>
-    <g transform="rotate(12 352 54)"><circle cx="352" cy="54" r="34" fill="url(#hcGold)"/><circle cx="352" cy="54" r="29" fill="none" stroke="#2b1b3d" stroke-width="1" stroke-dasharray="2 3"/><text x="352" y="51" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="10.5" font-weight="700" fill="#2b1b3d">COMING</text><text x="352" y="65" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="10.5" font-weight="700" fill="#2b1b3d">SOON</text></g>
+    <rect x="70" y="20" width="22" height="400" fill="#000" opacity=".35"/>
+    <path d="M118 34h174l-3 26H121Z" fill="#c8102e"/>
+    <text x="205" y="52" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#fff" textLength="160" lengthAdjust="spacingAndGlyphs">VISUALBOOK EDISI PERTAMA</text>
+    <text x="205" y="300" text-anchor="middle" font-family="Oswald,Impact,sans-serif" font-size="26" font-weight="700" letter-spacing="6" fill="#fff">THE</text>
+    <text x="205" y="350" text-anchor="middle" font-family="Oswald,Impact,sans-serif" font-size="60" font-weight="700" fill="#e3192b" textLength="214" lengthAdjust="spacingAndGlyphs">HUMAN</text>
+    <text x="205" y="398" text-anchor="middle" font-family="Oswald,Impact,sans-serif" font-size="60" font-weight="700" fill="#fff" textLength="160" lengthAdjust="spacingAndGlyphs">CODE</text>
+    <text x="205" y="412" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="7.5" font-weight="700" letter-spacing="3" fill="#c9d3de">PSIKOLOGI DIRI · CINTA · DUIT</text>
+    <g transform="rotate(-10 350 70)"><rect x="300" y="52" width="100" height="36" rx="3" fill="#c8102e" stroke="#fff" stroke-width="2"/><text x="350" y="77" text-anchor="middle" font-family="Oswald,Impact,sans-serif" font-size="18" font-weight="700" fill="#fff" textLength="84" lengthAdjust="spacingAndGlyphs">COMING SOON</text></g>
   </svg>
   <div>
     <span class="pill">Coming soon</span>
-    <h2>The Human Code</h2>
+    <h2>The <em>Human</em> Code</h2>
     <p class="kicker">Visualbook pertama Jelajah Minda</p>
     <p>Tiga pulau, satu peta. The Human Code menghimpunkan psikologi diri, cinta dan duit dalam satu buku bergambar, supaya anda nampak bagaimana cara kita berfikir tentang diri sendiri turut membentuk cara kita menyayangi dan berbelanja.</p>
     <ul>
