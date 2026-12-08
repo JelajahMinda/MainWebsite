@@ -98,6 +98,18 @@ a:focus-visible{outline:3px solid #ffb3bc;outline-offset:3px}
 .prod b{font-family:"DM Serif Display",serif;font-size:30px;font-weight:400;white-space:nowrap}
 .prod .btn{min-height:40px;padding:8px 18px;font-size:15px}
 .prod .lnk{font-weight:600;font-size:15px;white-space:nowrap}
+.hc{background:radial-gradient(80% 90% at 20% 30%,var(--plum2),var(--plum) 70%);color:#fff}
+.hc .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hc svg{width:100%;max-width:420px;margin:0 auto}
+.hc .pill{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--coral);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.hc h2{font-size:clamp(40px,5vw,60px)}
+.hc .kicker{color:#ffb3bc;font-weight:600;margin:6px 0 16px}
+.hc p{color:#e0d2ec}
+.hc ul{list-style:none;padding:0;margin:18px 0 24px;display:grid;gap:10px}
+.hc li{display:flex;gap:12px;align-items:baseline;color:#e0d2ec}
+.hc li b{color:#fff;min-width:4.5em}
+.hc li i{width:12px;height:12px;border-radius:50%;flex:none;transform:translateY(1px)}
+@media (max-width:760px){.hc .wrap{grid-template-columns:1fr}.hc svg{max-width:300px}}
 .prod .soon{color:var(--soft);font-weight:600;font-size:15px}
 footer{background:var(--plum);color:#d8c8e6;font-size:15px;padding-block:40px 24px}
 footer .grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:24px}
@@ -239,6 +251,35 @@ footer a{color:#fff}
   <div class="pgrid" id="products"></div>
   <p class="wait"><strong>Nota:</strong> Selepas tekan "Dapatkan sekarang", halaman ebook mungkin mengambil masa sehingga 1 minit untuk dibuka. Sila tunggu sebentar, jangan tutup halaman.</p>
   
+</div></section>
+
+<section class="hc" id="human-code"><div class="wrap">
+  <svg viewBox="0 0 420 360" role="img" aria-label="Kulit visualbook The Human Code: tiga pulau Diri, Cinta dan Duit dalam satu buku">
+    <ellipse cx="210" cy="330" rx="170" ry="18" fill="#000" opacity=".25"/>
+    <path d="M96 40 76 52v278l20-8Z" fill="#1a1026"/>
+    <rect x="96" y="30" width="236" height="292" rx="6" fill="#f6f0fb"/>
+    <rect x="96" y="30" width="236" height="292" rx="6" fill="none" stroke="#ffb3bc" stroke-width="2"/>
+    <path d="M150 196C170 160 190 150 214 156S258 182 272 156 262 110 240 104" fill="none" stroke="#2b1b3d" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <ellipse cx="150" cy="200" rx="34" ry="20" fill="#ffd9e2"/><path d="M150 210c-8-6-12-10-12-14a6 6 0 0 1 12-2a6 6 0 0 1 12 2c0 4-4 8-12 14Z" fill="#ff5d6c"/>
+    <ellipse cx="276" cy="164" rx="34" ry="20" fill="#d7f5c4"/><g fill="#1fa463"><rect x="262" y="160" width="7" height="10" rx="1"/><rect x="272" y="153" width="7" height="17" rx="1"/><rect x="282" y="146" width="7" height="24" rx="1"/></g>
+    <ellipse cx="232" cy="100" rx="34" ry="20" fill="#e6dcf2"/><circle cx="232" cy="98" r="10" fill="#8f6bc1"/><circle cx="232" cy="98" r="4" fill="#fff"/>
+    <circle cx="214" cy="156" r="6" fill="#ff5d6c" stroke="#2b1b3d" stroke-width="2"/>
+    <text x="214" y="262" text-anchor="middle" font-family="DM Serif Display,serif" font-size="30" fill="#2b1b3d">The Human Code</text>
+    <text x="214" y="290" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#8f6bc1">DIRI · CINTA · DUIT</text>
+    <g transform="rotate(14 360 60)"><circle cx="360" cy="60" r="34" fill="#ff5d6c"/><text x="360" y="56" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="11" font-weight="700" fill="#fff">AKAN</text><text x="360" y="71" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="11" font-weight="700" fill="#fff">DATANG</text></g>
+  </svg>
+  <div>
+    <span class="pill">Akan datang</span>
+    <h2>The Human Code</h2>
+    <p class="kicker">Visualbook pertama Jelajah Minda</p>
+    <p>Tiga pulau, satu peta. The Human Code menghimpunkan psikologi diri, cinta dan duit dalam satu buku bergambar, supaya anda nampak bagaimana cara kita berfikir tentang diri sendiri turut membentuk cara kita menyayangi dan berbelanja.</p>
+    <ul>
+      <li><i style="background:#8f6bc1"></i><b>Diri</b> Emosi, tabiat dan suara dalam kepala.</li>
+      <li><i style="background:#ff5d6c"></i><b>Cinta</b> Kenapa kita memilih, menyayangi dan bergaduh.</li>
+      <li><i style="background:#1fa463"></i><b>Duit</b> Minda di sebalik berbelanja, menyimpan dan mencuba.</li>
+    </ul>
+    <a class="btn" href="mailto:officialjelajahminda@gmail.com?subject=Beritahu%20saya%20bila%20The%20Human%20Code%20keluar">Beritahu saya bila keluar</a>
+  </div>
 </div></section>
 
 <footer id="hubungi"><div class="wrap">
