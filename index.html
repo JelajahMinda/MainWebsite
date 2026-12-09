@@ -377,7 +377,7 @@ const PRODUCTS = [
   { title: "Buat Duit Guna AI", desc: "Cara orang biasa menjana pendapatan sampingan dan sepenuh masa dengan AI, langkah demi langkah, tanpa perlu pandai coding.", price: "RM17.90",
     buyLink: "", landing: "https://buat-duit-guna-ai.onrender.com",
     colors: ["#d6f0ea", "#0f4d45", "#e2a21e"], motif: "growth", image: "images/buat-duit-guna-ai.jpg" },
-  { title: "The Art of Understanding Yourself", desc: "Seni memahami siapa diri anda yang sebenar, apa yang anda rasa, dan ke mana anda mahu pergi.", price: "",
+  { title: "The Art of Understanding Yourself", desc: "Seni memahami siapa diri anda yang sebenar, apa yang anda rasa, dan ke mana anda mahu pergi.", price: "RM17.90",
     buyLink: "", landing: "", soon: true,
     colors: ["#efe7f8", "#2e2925", "#a35e39"], motif: "mind", image: "images/art-of-understanding-yourself.jpg" }
 ];
@@ -403,7 +403,7 @@ document.getElementById("products").innerHTML = PRODUCTS.map(b => `
     <div class="pb">
       <h3>${esc(b.title)}</h3>
       <p>${esc(b.desc)}</p>
-      <div class="row">${b.soon ? `<span class="soon">Akan datang</span>` : `
+      <div class="row">${b.soon ? `${b.price ? `<b>${esc(b.price)}</b>` : ""}<span class="soon">Akan datang</span>` : `
         <b>${esc(b.price)}</b>
         ${b.landing ? `<a class="btn" href="${esc(b.landing)}" target="_blank" rel="noopener">Dapatkan sekarang</a>` : ""}`}
       </div>
