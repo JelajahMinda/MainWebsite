@@ -272,7 +272,8 @@ footer a{color:#fff}
 <section id="produk"><div class="wrap">
   <div class="head"><h2>Ebook Jelajah Minda</h2><p>Mahu teroka lebih dalam? Setiap ebook mengupas satu pulau dengan panduan langkah demi langkah.</p></div>
   <div class="pgrid" id="products"></div>
-  <p class="wait"><strong>Nota:</strong> Selepas tekan "Dapatkan sekarang", halaman ebook mungkin mengambil masa sehingga 1 minit untuk dibuka. Sila tunggu sebentar, jangan tutup halaman.</p>
+  <p class="wait"><strong>Nota:</strong> Semua ebook sedang diselenggara buat sementara waktu. Sila kembali tidak lama lagi.</p>
+  <!-- Nota asal (pulihkan bila ebook dibuka semula): <strong>Nota:</strong> Selepas tekan "Dapatkan sekarang", halaman ebook mungkin mengambil masa sehingga 1 minit untuk dibuka. Sila tunggu sebentar, jangan tutup halaman. -->
   
 </div></section>
 
@@ -367,6 +368,8 @@ const SITE = {
 /* Produk: salin satu blok { ... } untuk tambah ebook atau produk baru.
    colors: [kulit, gelap, aksen]; motif: "heart", "growth", "mind"; soon: true jika belum lancar
    image: gambar kulit dalam folder images (jika tiada, kulit dilukis automatik) */
+/* MAINTENANCE: true = semua ebook papar "Sedang diselenggara" tanpa butang. Tukar ke false bila laman ebook dibuka semula. */
+const MAINTENANCE = true;
 const PRODUCTS = [
   { title: "Psychology of Love", desc: "Memahami cinta melalui sains: dari crush, angau, gaduh dan putus, hingga cinta yang kekal lama.", price: "RM14.90",
     buyLink: "https://payhip.com/", landing: "https://psychology-of-love-site.onrender.com",
@@ -403,7 +406,7 @@ document.getElementById("products").innerHTML = PRODUCTS.map(b => `
     <div class="pb">
       <h3>${esc(b.title)}</h3>
       <p>${esc(b.desc)}</p>
-      <div class="row">${b.soon ? `${b.price ? `<b>${esc(b.price)}</b>` : ""}<span class="soon">Akan datang</span>` : `
+      <div class="row">${(MAINTENANCE || b.soon) ? `${b.price ? `<b>${esc(b.price)}</b>` : ""}<span class="soon">${MAINTENANCE ? "Sedang diselenggara" : "Akan datang"}</span>` : `
         <b>${esc(b.price)}</b>
         ${b.landing ? `<a class="btn" href="${esc(b.landing)}" target="_blank" rel="noopener">Dapatkan sekarang</a>` : ""}`}
       </div>
