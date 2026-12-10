@@ -80,3 +80,8 @@ footer{background:var(--plum);color:#d8c8e6;font-size:15px;padding-block:28px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap}
 footer a{color:#fff}
 @media(max-width:600px){nav .links{gap:14px}nav .links a{font-size:15px}.post{grid-template-columns:minmax(0,1fr)}.thumb{aspect-ratio:3/1}.thumb svg{width:auto;height:70%}.cta{grid-template-columns:minmax(0,1fr)}.cta img{width:96px}}
+/* Butang kongsi di hujung artikel */
+.share{margin:40px 0 0;padding:22px 24px;border-radius:22px;background:var(--duit);color:var(--duitink);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.share p{flex-basis:100%;margin:0 0 4px;font-weight:700;color:var(--duitink)}
+.share a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;background:var(--bg);color:var(--ink);border:1px solid var(--line);font-weight:700;font-size:15px;text-decoration:none}
+.share a:hover{border-color:var(--duitmark);color:var(--duitmark)}

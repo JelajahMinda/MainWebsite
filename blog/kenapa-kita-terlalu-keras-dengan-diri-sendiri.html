@@ -10,6 +10,8 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);
 gtag('js',new Date());gtag('config','G-4W8M5F3Z3E');
 /* Kira klik ke landing page ebook sebagai event "klik_ebook" */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="psychology-of-love-site.onrender.com"],a[href*="jana-pendapatan.onrender.com"],a[href*="buat-duit-guna-ai.onrender.com"]');if(!a)return;var h=a.href;gtag('event','klik_ebook',{ebook:h.indexOf('psychology-of-love')>-1?'Psychology of Love':h.indexOf('buat-duit-guna-ai')>-1?'Buat Duit Guna AI':'Jana Pendapatan From Zero',halaman:location.pathname});});
+/* Kira klik butang kongsi sebagai event "share" */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-kongsi]');if(a)gtag('event','share',{method:a.getAttribute('data-kongsi'),content_type:'artikel',item_id:location.pathname});});
 </script>
 <title>Kenapa Kita Terlalu Keras dengan Diri Sendiri? | Jelajah Minda</title>
 <meta name="description" content="Kenapa suara dalam kepala selalu mengkritik? Kenali punca pengkritik dalaman, kenapa self-compassion lebih berkesan daripada marah diri, dan lima langkah mudah untuk mula.">
@@ -28,7 +30,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="blog.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Kenapa Kita Terlalu Keras dengan Diri Sendiri?","datePublished":"2026-12-08","inLanguage":"ms","author":{"@type":"Organization","name":"Jelajah Minda"},"publisher":{"@type":"Organization","name":"Jelajah Minda","logo":{"@type":"ImageObject","url":"https://jelajahminda.onrender.com/images/logo-sm.png"}},"image":"https://jelajahminda.onrender.com/images/logo-full.png","mainEntityOfPage":"https://jelajahminda.onrender.com/blog/kenapa-kita-terlalu-keras-dengan-diri-sendiri.html"}
+{"@context":"https://schema.org","@type":"Article","headline":"Kenapa Kita Terlalu Keras dengan Diri Sendiri?","datePublished":"2026-12-08","dateModified":"2026-12-10","description":"Kenapa suara dalam kepala selalu mengkritik? Kenali punca pengkritik dalaman, kenapa self-compassion lebih berkesan daripada marah diri, dan lima langkah mudah untuk mula.","inLanguage":"ms","author":{"@type":"Organization","name":"Jelajah Minda"},"publisher":{"@type":"Organization","name":"Jelajah Minda","logo":{"@type":"ImageObject","url":"https://jelajahminda.onrender.com/images/logo-sm.png"}},"image":"https://jelajahminda.onrender.com/images/logo-full.png","mainEntityOfPage":"https://jelajahminda.onrender.com/blog/kenapa-kita-terlalu-keras-dengan-diri-sendiri.html"}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Utama","item":"https://jelajahminda.onrender.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://jelajahminda.onrender.com/blog/"},{"@type":"ListItem","position":3,"name":"Psikologi diri","item":"https://jelajahminda.onrender.com/blog/psikologi-diri.html"},{"@type":"ListItem","position":4,"name":"Kenapa Kita Terlalu Keras dengan Diri Sendiri?","item":"https://jelajahminda.onrender.com/blog/kenapa-kita-terlalu-keras-dengan-diri-sendiri.html"}]}
@@ -102,6 +104,14 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <li><strong>Rehat self-compassion 30 saat.</strong> Letak tangan di dada dan katakan perlahan: "Ini memang susah. Semua orang pernah rasa begini. Semoga aku berlembut dengan diri sendiri."</li>
   </ol>
   <p>Pengkritik dalaman tak akan diam sepenuhnya, dan itu normal. Matlamatnya bukan untuk membisukan ia, tetapi supaya ia bukan lagi satu-satunya suara yang anda dengar.</p>
+
+  <div class="share">
+    <p>Rasa artikel ini membantu? Kongsi dengan kawan:</p>
+    <a href="https://wa.me/?text=Kenapa%20kita%20terlalu%20keras%20dengan%20diri%20sendiri%3F%20https%3A%2F%2Fjelajahminda.onrender.com%2Fblog%2Fkenapa-kita-terlalu-keras-dengan-diri-sendiri.html" target="_blank" rel="noopener" data-kongsi="whatsapp">WhatsApp</a>
+    <a href="https://t.me/share/url?url=https%3A%2F%2Fjelajahminda.onrender.com%2Fblog%2Fkenapa-kita-terlalu-keras-dengan-diri-sendiri.html&amp;text=Kenapa%20kita%20terlalu%20keras%20dengan%20diri%20sendiri%3F" target="_blank" rel="noopener" data-kongsi="telegram">Telegram</a>
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjelajahminda.onrender.com%2Fblog%2Fkenapa-kita-terlalu-keras-dengan-diri-sendiri.html" target="_blank" rel="noopener" data-kongsi="facebook">Facebook</a>
+    <a href="https://x.com/intent/post?url=https%3A%2F%2Fjelajahminda.onrender.com%2Fblog%2Fkenapa-kita-terlalu-keras-dengan-diri-sendiri.html&amp;text=Kenapa%20kita%20terlalu%20keras%20dengan%20diri%20sendiri%3F" target="_blank" rel="noopener" data-kongsi="x">X</a>
+  </div>
 
   <div class="more">
     <h2>Baca juga</h2>
