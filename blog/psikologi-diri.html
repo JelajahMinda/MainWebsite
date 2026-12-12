@@ -9,7 +9,7 @@
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-4W8M5F3Z3E');
 /* Kira klik ke landing page ebook sebagai event "klik_ebook" */
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="psychology-of-love-site.onrender.com"],a[href*="jana-pendapatan-site.onrender.com"],a[href*="buat-duit-guna-ai.onrender.com"]');if(!a)return;var h=a.href;gtag('event','klik_ebook',{ebook:h.indexOf('psychology-of-love')>-1?'Psychology of Love':h.indexOf('buat-duit-guna-ai')>-1?'Buat Duit Guna AI':'Jana Pendapatan From Zero',halaman:location.pathname});});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="psychology-of-love-site.onrender.com"],a[href*="jana-pendapatan-site.onrender.com"],a[href*="buat-duit-guna-ai.onrender.com"],a[href*="art-of-understanding-yourself.onrender.com"]');if(!a)return;var h=a.href;gtag('event','klik_ebook',{ebook:h.indexOf('psychology-of-love')>-1?'Psychology of Love':h.indexOf('buat-duit-guna-ai')>-1?'Buat Duit Guna AI':h.indexOf('art-of-understanding')>-1?'The Art of Understanding Yourself':'Jana Pendapatan From Zero',halaman:location.pathname});});
 </script>
 <title>Psikologi Diri: Artikel Tentang Emosi, Tabiat dan Keyakinan | Jelajah Minda</title>
 <meta name="description" content="Artikel psikologi diri: kenapa kita mengkritik diri, sukar mengurus emosi, susah membina tabiat dan kurang yakin, dalam bahasa yang mudah.">
@@ -68,13 +68,13 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     </div>
   </a>
 
-  <aside class="cta" aria-label="Ebook akan datang">
+  <aside class="cta" aria-label="Ebook">
     <img src="../images/art-of-understanding-yourself.jpg" alt="Kulit ebook The Art of Understanding Yourself" width="110" loading="lazy">
     <div>
-      <span class="tag">Ebook akan datang</span>
       <h3>The Art of Understanding Yourself</h3>
       <p>Seni memahami siapa diri anda yang sebenar, apa yang anda rasa, dan ke mana anda mahu pergi. Panduan mengenal diri, edisi Bahasa Melayu.</p>
-      <small>RM17.90 · Belum dilancarkan. Nantikan tidak lama lagi.</small>
+      <a class="btn" href="https://art-of-understanding-yourself.onrender.com" target="_blank" rel="noopener">Dapatkan ebook, RM17.90</a>
+      <small>Halaman ebook mungkin mengambil masa sehingga 1 minit untuk dibuka.</small>
     </div>
   </aside>
 </main>
