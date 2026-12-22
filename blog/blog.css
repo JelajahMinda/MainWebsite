@@ -63,6 +63,7 @@ article p,article li{max-width:68ch}
 article p{margin:0 0 18px}
 .lead{font-size:20px;line-height:1.6}
 article h2{font-size:clamp(26px,3vw,32px);margin:40px 0 14px}
+article>h3{font-size:23px;line-height:1.25;margin:30px 0 8px}
 article ul,article ol{padding-left:22px;margin:0 0 18px}
 article li{margin-bottom:8px}
 article strong{color:var(--ink)}
