@@ -86,3 +86,4 @@ footer a{color:#fff}
 .share p{flex-basis:100%;margin:0 0 4px;font-weight:700;color:var(--duitink)}
 .share a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;background:var(--bg);color:var(--ink);border:1px solid var(--line);font-weight:700;font-size:15px;text-decoration:none}
 .share a:hover{border-color:var(--duitmark);color:var(--duitmark)}
+.topik a{text-decoration:underline}
