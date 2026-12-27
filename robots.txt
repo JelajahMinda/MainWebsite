@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jelajahminda.onrender.com/sitemap.xml
+Sitemap: https://jelajahminda.onrender.com/feed.xml
